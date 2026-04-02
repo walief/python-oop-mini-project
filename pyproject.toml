@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-oop-mini-project"
+version = "0.1.0"
+description = "A small Python mini-project demonstrating core OOP concepts."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "drfurst" }
+]
+
+[tool.setuptools]
+py-modules = ["demo", "dog", "pizza", "point", "showcase"]
